@@ -1,0 +1,40 @@
+.trail-container {
+
+  position:fixed;
+
+  inset:0;
+
+  pointer-events:none;
+
+  overflow:hidden;
+
+  z-index:9999;
+
+}
+
+
+.floating-sticker {
+
+  position:absolute;
+
+
+  transform:
+  translate(-50%, -50%);
+
+
+  font-size:70px;
+
+
+  line-height:1;
+
+
+  user-select:none;
+
+
+  filter:
+  drop-shadow(
+    0 12px 20px
+    rgba(0,0,0,0.15)
+  );
+
+}

@@ -1,0 +1,38 @@
+.cursor-glow {
+
+  position: fixed;
+
+  width: 220px;
+
+  height: 220px;
+
+  border-radius: 50%;
+
+
+  background:
+  radial-gradient(
+    circle,
+    rgba(139,92,246,0.18),
+    rgba(139,92,246,0.06),
+    transparent 70%
+  );
+
+
+  pointer-events: none;
+
+
+  transform:
+  translate(-50%, -50%);
+
+
+  filter: blur(25px);
+
+
+  z-index: 1;
+
+
+  transition:
+  left .15s ease-out,
+  top .15s ease-out;
+
+}

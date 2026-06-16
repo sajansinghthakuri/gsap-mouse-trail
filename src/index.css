@@ -1,0 +1,240 @@
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+
+body {
+
+  font-family:
+  "Inter",
+  Arial,
+  sans-serif;
+
+  background:
+  #faf7f2;
+
+  color:#111827;
+
+  overflow:hidden;
+
+}
+
+
+
+.hero {
+
+  height:100vh;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  position:relative;
+
+  overflow:hidden;
+
+}
+
+
+
+/* soft background glow */
+
+.hero-glow {
+
+  position:absolute;
+
+  width:500px;
+
+  height:500px;
+
+  background:
+  radial-gradient(
+    circle,
+    rgba(124,58,237,.18),
+    transparent 65%
+  );
+
+  filter:blur(30px);
+
+  z-index:0;
+
+}
+
+
+
+/* content */
+
+.hero-content {
+
+  position:relative;
+
+  z-index:2;
+
+  text-align:center;
+
+  max-width:900px;
+
+  padding:20px;
+
+}
+
+
+
+.tag {
+
+  display:inline-block;
+
+  padding:8px 18px;
+
+  border-radius:50px;
+
+  background:
+  rgba(255,255,255,.7);
+
+  backdrop-filter:blur(10px);
+
+  font-size:.9rem;
+
+  color:#555;
+
+  margin-bottom:25px;
+
+  border:1px solid rgba(0,0,0,.05);
+
+}
+
+
+
+.hero-content h1 {
+
+  font-size:
+  clamp(3.5rem,8vw,6.5rem);
+
+  line-height:.95;
+
+  letter-spacing:-4px;
+
+  font-weight:800;
+
+}
+
+
+
+.hero-content h1 span {
+
+
+  background:
+  linear-gradient(
+    90deg,
+    #ff6b6b,
+    #8b5cf6,
+    #2563eb
+  );
+
+
+  -webkit-background-clip:text;
+
+  -webkit-text-fill-color:transparent;
+
+
+}
+
+
+
+.description {
+
+  max-width:550px;
+
+  margin:30px auto 0;
+
+  font-size:1.15rem;
+
+  line-height:1.7;
+
+  color:#6b7280;
+
+}
+
+
+
+.actions {
+
+  margin-top:40px;
+
+  display:flex;
+
+  justify-content:center;
+
+  gap:18px;
+
+}
+
+
+
+.hero-button,
+.secondary-button {
+
+
+  padding:15px 32px;
+
+  border-radius:50px;
+
+  text-decoration:none;
+
+  font-weight:600;
+
+  transition:.3s;
+
+}
+
+
+
+.hero-button {
+
+
+  background:#111827;
+
+  color:white;
+
+  box-shadow:
+  0 15px 30px rgba(0,0,0,.15);
+
+}
+
+
+
+.hero-button:hover {
+
+  transform:
+  translateY(-5px);
+
+}
+
+
+
+.secondary-button {
+
+
+  background:white;
+
+  color:#111827;
+
+  border:
+  1px solid rgba(0,0,0,.1);
+
+}
+
+
+
+.secondary-button:hover {
+
+  transform:
+  translateY(-5px);
+
+  background:#f3f4f6;
+
+}
